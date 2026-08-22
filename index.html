@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rajani Thakan - Full Stack Developer | MERN Stack | Java | DSA" />
+  <title>Rajani Thakan — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ─────────────────────────────────────── -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo">Rajani Thakan</a>
+      <nav class="nav__menu" id="navMenu">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav__overlay" id="navOverlay"></div>
+
+  <!-- ── HERO ───────────────────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero__noise"></div>
+    <div class="hero__glow hero__glow--1"></div>
+    <div class="hero__glow hero__glow--2"></div>
+
+    <div class="hero__inner">
+      <!-- LEFT: Text -->
+      <div class="hero__text">
+        <div class="hero__chip">
+          <span class="chip__dot"></span>
+          Available for opportunities
+        </div>
+
+        <h1 class="hero__name">Rajani<br /><span>Thakan</span></h1>
+
+        <p class="hero__role">
+          <span class="role__prefix">I'm a </span>
+          <span class="role__typed" id="typedRole"></span><span class="role__cursor">_</span>
+        </p>
+
+        <p class="hero__bio">
+          Computer Science Engineering graduate skilled in Java, Data Structures &amp; Algorithms,
+          Full-Stack Development, and Software Engineering — with hands-on experience building
+          scalable web applications using the MERN stack.
+        </p>
+
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn--ghost">Hire Me</a>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn--ghost">
+            <i class="fa-solid fa-file-arrow-down"></i> View Resume
+          </a>
+        </div>
+
+        <!-- Hero: only LinkedIn + GitHub -->
+        <div class="hero__links">
+          <a href="https://www.linkedin.com/in/rajani-thakan-550317272/" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/rajani4001" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Decorative code block -->
+      <div class="hero__visual">
+        <div class="code-card">
+          <div class="code-card__bar">
+            <span class="code-card__dot dot--red"></span>
+            <span class="code-card__dot dot--yellow"></span>
+            <span class="code-card__dot dot--green"></span>
+            <span class="code-card__file">rajani.js</span>
+          </div>
+          <div class="code-card__body">
+            <pre><code><span class="c-kw">const</span> <span class="c-var">developer</span> <span class="c-op">=</span> {
+  <span class="c-key">name</span><span class="c-op">:</span> <span class="c-str">"Rajani Thakan"</span>,
+  <span class="c-key">role</span><span class="c-op">:</span> <span class="c-str">"Full Stack Developer or SDE"</span>,
+  <span class="c-key">stack</span><span class="c-op">:</span> [<span class="c-str">"React"</span>, <span class="c-str">"Node"</span>, <span class="c-str">"MongoDB"</span>],
+  <span class="c-key">language</span><span class="c-op">:</span> [<span class="c-str">"Java"</span>, <span class="c-str">"JavaScript"</span>],
+  <span class="c-key">dsa</span><span class="c-op">:</span> <span class="c-str">"900+ problems solved"</span>,
+  <span class="c-key">cgpa</span><span class="c-op">:</span> <span class="c-num">8.23</span>,
+  <span class="c-key">openToWork</span><span class="c-op">:</span> <span class="c-bool">true</span>
+};</code></pre>
+          </div>
+          <div class="code-card__footer">
+            <span class="code-card__status">
+              <span class="code-card__led"></span> Ready to build
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ── ABOUT ──────────────────────────────────────── -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__head fade-up">
+        <h2 class="section__title">About Me</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text fade-up">
+          <p>
+            I'm a <strong>Computer Science Engineering</strong> graduate from Arya College of
+            Engineering &amp; IT, Jaipur (CGPA 8.23/10), currently based in <strong>Bengaluru, India</strong>.
+          </p>
+          <p>
+            I specialise in building <strong>full-stack web applications</strong> using the MERN stack —
+            from secure REST APIs to pixel-perfect responsive UIs. My passion for <strong>Data Structures &amp;
+            Algorithms</strong> keeps me sharp: 900+ problems solved across multiple platforms.
+          </p>
+          <p>
+            I've also worked as an <strong>AI/ML Intern</strong> at WE RNS IT Solutions, building
+            machine learning models with Python, FastAPI, and MongoDB.
+          </p>
+          <div class="about__detail">
+            <div class="about__detail-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Bengaluru, India</span>
+            </div>
+            <div class="about__detail-item">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+918949336487">+91 89493 36487</a>
+            </div>
+            <div class="about__detail-item">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:thakanrajani@gmail.com">thakanrajani@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__stats fade-up" data-delay="100">
+          <div class="stat-box">
+            <span class="stat-box__num counter" data-target="400">0</span><span class="stat-box__plus">+</span>
+            <p>LeetCode Problems</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-box__num counter" data-target="500">0</span><span class="stat-box__plus">+</span>
+            <p>DSA (GFG, CodeChef, HackerRank)</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-box__num counter" data-target="200">0</span><span class="stat-box__plus">+</span>
+            <p>Day Streak on LeetCode</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-box__num">8.23</span><span class="stat-box__plus">/10</span>
+            <p>B.Tech CGPA</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ─────────────────────────────────────── -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <div class="section__head section__head--center fade-up">
+        <h2 class="section__title">Technical Skills</h2>
+      </div>
+
+      <div class="skills__grid">
+
+        <div class="skill-group fade-up" data-delay="0">
+          <div class="skill-group__head">
+            <i class="fa-solid fa-terminal"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-group__list">
+            <div class="skill-item"><i class="fa-brands fa-java"></i> Java</div>
+            <div class="skill-item"><i class="fa-brands fa-js"></i> JavaScript</div>
+            <div class="skill-item"><i class="fa-solid fa-database"></i> SQL</div>
+          </div>
+        </div>
+
+        <div class="skill-group fade-up" data-delay="80">
+          <div class="skill-group__head">
+            <i class="fa-solid fa-layer-group"></i>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-group__list">
+            <div class="skill-item"><i class="fa-brands fa-react"></i> React.js</div>
+            <div class="skill-item"><i class="fa-brands fa-node-js"></i> Node.js</div>
+            <div class="skill-item"><i class="fa-solid fa-server"></i> Express.js</div>
+            <div class="skill-item"><i class="fa-solid fa-cubes"></i> Redux Toolkit</div>
+            <div class="skill-item"><i class="fa-solid fa-wind"></i> Tailwind CSS</div>
+            <div class="skill-item"><i class="fa-brands fa-html5"></i> HTML</div>
+            <div class="skill-item"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+          </div>
+        </div>
+
+        <div class="skill-group fade-up" data-delay="160">
+          <div class="skill-group__head">
+            <i class="fa-solid fa-database"></i>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-group__list">
+            <div class="skill-item"><i class="fa-solid fa-leaf"></i> MongoDB</div>
+            <div class="skill-item"><i class="fa-solid fa-link"></i> Mongoose</div>
+          </div>
+        </div>
+
+        <div class="skill-group fade-up" data-delay="240">
+          <div class="skill-group__head">
+            <i class="fa-solid fa-wrench"></i>
+            <h3>Tools &amp; Platforms</h3>
+          </div>
+          <div class="skill-group__list">
+            <div class="skill-item"><i class="fa-brands fa-git-alt"></i> Git</div>
+            <div class="skill-item"><i class="fa-brands fa-github"></i> GitHub</div>
+            <div class="skill-item"><i class="fa-solid fa-paper-plane"></i> Postman</div>
+            <div class="skill-item"><i class="fa-solid fa-code"></i> VS Code</div>
+            <div class="skill-item"><i class="fa-solid fa-coffee"></i> IntelliJ IDEA</div>
+            <div class="skill-item"><i class="fa-solid fa-cloud-upload-alt"></i> Vercel</div>
+            <div class="skill-item"><i class="fa-solid fa-server"></i> Render</div>
+            <div class="skill-item"><i class="fa-brands fa-figma"></i> Figma</div>
+          </div>
+        </div>
+
+        <div class="skill-group fade-up" data-delay="320">
+          <div class="skill-group__head">
+            <i class="fa-solid fa-microchip"></i>
+            <h3>CS Fundamentals</h3>
+          </div>
+          <div class="skill-group__list">
+            <div class="skill-item"><i class="fa-solid fa-sitemap"></i> DSA</div>
+            <div class="skill-item"><i class="fa-solid fa-cubes"></i> OOP</div>
+            <div class="skill-item"><i class="fa-solid fa-table"></i> DBMS</div>
+            <div class="skill-item"><i class="fa-solid fa-desktop"></i> Operating Systems</div>
+            <div class="skill-item"><i class="fa-solid fa-network-wired"></i> Computer Networks</div>
+            <div class="skill-item"><i class="fa-solid fa-diagram-project"></i> System Design</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ─────────────────────────────────── -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section__head section__head--center fade-up">
+        <h2 class="section__title">Work Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item fade-up">
+          <div class="tl-item__marker">
+            <div class="tl-item__dot"></div>
+          </div>
+          <div class="tl-item__card">
+            <div class="tl-item__top">
+              <div>
+                <h3 class="tl-item__role">AI &amp; Machine Learning Intern</h3>
+                <p class="tl-item__company">
+                  <i class="fa-solid fa-building"></i> WE RNS IT Solutions
+                </p>
+              </div>
+              <span class="tl-item__date">Jun 2025 – Jul 2025</span>
+            </div>
+            <ul class="tl-item__points">
+              <li>Completed a 45-day internship focused on AI/ML and backend application development.</li>
+              <li>Built machine learning models using Python, NumPy, Pandas, and FastAPI.</li>
+              <li>Performed data preprocessing, model evaluation, and MongoDB integration.</li>
+            </ul>
+            <div class="tl-item__techs">
+              <span>Python</span><span>NumPy</span><span>Pandas</span><span>FastAPI</span><span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ───────────────────────────────────── -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <div class="section__head section__head--center fade-up">
+        <h2 class="section__title">Projects</h2>
+      </div>
+
+      <div class="projects__grid">
+
+        <!-- Project 1: Visual Algorithm Simulator -->
+        <article class="project-card fade-up" data-delay="0">
+          <div class="project-card__top">
+            <div class="project-card__icon">
+              <i class="fa-solid fa-chart-gantt"></i>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://visual-algorithm-simulator-kappa.vercel.app/" target="_blank" rel="noopener" title="Live Demo" class="project-card__btn">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="https://github.com/rajani4001/Visual-Algorithm-Simulator" target="_blank" rel="noopener" title="GitHub" class="project-card__btn">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Visual Algorithm Simulator</h3>
+          <p class="project-card__desc">
+            An interactive platform that visualises 21+ Data Structures and Algorithms with
+            step-by-step animations, built-in quizzes, progress tracking, and Big-O complexity charts.
+          </p>
+          <ul class="project-card__bullets">
+            <li>21+ DSA visualisations with real-time animations</li>
+            <li>Progress tracking persisted via Local Storage</li>
+            <li>Built-in quizzes &amp; complexity visualisation</li>
+          </ul>
+          <div class="project-card__stack">
+            <span>React.js</span><span>JavaScript</span><span>Tailwind CSS</span>
+            <span>React Router</span><span>Vite</span>
+          </div>
+        </article>
+
+        <!-- Project 2: MovieVerse -->
+        <article class="project-card fade-up" data-delay="100">
+          <div class="project-card__top">
+            <div class="project-card__icon">
+              <i class="fa-solid fa-film"></i>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://movie-verse-blush.vercel.app/" target="_blank" rel="noopener" title="Live Demo" class="project-card__btn">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="https://github.com/rajani4001/MovieVerse" target="_blank" rel="noopener" title="GitHub" class="project-card__btn">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">MovieVerse</h3>
+          <p class="project-card__desc">
+            A full-stack movie streaming platform with secure authentication, category-wise browsing,
+            trending movies, watchlist, favourites, user profiles, and a complete admin content panel.
+          </p>
+          <ul class="project-card__bullets">
+            <li>JWT auth, protected routes &amp; role-based access</li>
+            <li>Centralised state management via Redux Toolkit</li>
+            <li>Clean RESTful APIs with Axios &amp; Mongoose</li>
+            <li>Fully responsive across all screen sizes</li>
+          </ul>
+          <div class="project-card__stack">
+            <span>MongoDB</span><span>React.js</span><span>Express.js</span>
+            <span>Node.js</span><span>Redux Toolkit</span><span>JWT</span><span>Tailwind CSS</span>
+          </div>
+        </article>
+
+        <!-- Project 3: Developer Portfolio Builder -->
+        <article class="project-card fade-up" data-delay="200">
+          <div class="project-card__top">
+            <div class="project-card__icon">
+              <i class="fa-solid fa-pen-ruler"></i>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://developer-portfolio-builder.vercel.app/" target="_blank" rel="noopener" title="Live Demo" class="project-card__btn">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="https://github.com/rajani4001/developer-portfolio-builder" target="_blank" rel="noopener" title="GitHub" class="project-card__btn">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Developer Portfolio Builder</h3>
+          <p class="project-card__desc">
+            A tool that allows developers to create and customise their own professional portfolio
+            websites with ease — no coding required.
+          </p>
+          <ul class="project-card__bullets">
+            <li>Dynamic portfolio generation for developers</li>
+            <li>Clean, customisable templates</li>
+            <li>Live preview &amp; instant deployment</li>
+          </ul>
+          <div class="project-card__stack">
+            <span>React.js</span><span>JavaScript</span><span>Tailwind CSS</span><span>Vercel</span>
+          </div>
+        </article>
+
+        <!-- Project 4: NextCart -->
+        <article class="project-card fade-up" data-delay="300">
+          <div class="project-card__top">
+            <div class="project-card__icon">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://github.com/rajani4001/nextcart" target="_blank" rel="noopener" title="GitHub" class="project-card__btn">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">NextCart</h3>
+          <p class="project-card__desc">
+            A modern e-commerce web application with product listings, cart management,
+            and a smooth shopping experience.
+          </p>
+          <ul class="project-card__bullets">
+            <li>Product listing with filters &amp; search</li>
+            <li>Cart &amp; order management</li>
+            <li>Responsive UI across all devices</li>
+          </ul>
+          <div class="project-card__stack">
+            <span>React.js</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </article>
+
+        <!-- Project 5: Amazon Clone -->
+        <article class="project-card fade-up" data-delay="400">
+          <div class="project-card__top">
+            <div class="project-card__icon">
+              <i class="fa-brands fa-amazon"></i>
+            </div>
+            <div class="project-card__actions">
+              <a href="https://github.com/rajani4001/Amazon_Clone" target="_blank" rel="noopener" title="GitHub" class="project-card__btn">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Amazon Clone</h3>
+          <p class="project-card__desc">
+            A front-end clone of Amazon's homepage with a fully responsive layout,
+            navigation bar, product grid, and footer sections.
+          </p>
+          <ul class="project-card__bullets">
+            <li>Pixel-perfect Amazon UI replica</li>
+            <li>Responsive design with CSS Flexbox &amp; Grid</li>
+            <li>Interactive navbar &amp; product cards</li>
+          </ul>
+          <div class="project-card__stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ACHIEVEMENTS ──────────────────────────────── -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section__head section__head--center fade-up">
+        <h2 class="section__title">Milestones</h2>
+      </div>
+
+      <div class="achievements__grid">
+        <div class="ach-card fade-up" data-delay="0">
+          <div class="ach-card__icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          <div class="ach-card__body">
+            <h3>LeetCode 400+</h3>
+            <p>Solved <strong>400+ problems</strong> on LeetCode. Earned milestone badges for <strong>50, 100 &amp; 200-day streaks</strong>. Currently maintaining a <strong>200+ day streak</strong>.</p>
+          </div>
+        </div>
+        <div class="ach-card fade-up" data-delay="100">
+          <div class="ach-card__icon"><i class="fa-solid fa-star"></i></div>
+          <div class="ach-card__body">
+            <h3>500+ DSA Problems</h3>
+            <p>Solved <strong>500+ DSA problems</strong> across GeeksforGeeks, CodeChef, and HackerRank. Achieved <strong>5-Star Rating</strong> on HackerRank.</p>
+          </div>
+        </div>
+        <div class="ach-card fade-up" data-delay="200">
+          <div class="ach-card__icon"><i class="fa-solid fa-trophy"></i></div>
+          <div class="ach-card__body">
+            <h3>Hackathon Participant</h3>
+            <p>Competed in <strong>Hack The League 2023</strong> and <strong>Hack Arya Verse 2025</strong>, demonstrating problem-solving and collaborative engineering skills.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ─────────────────────────────────── -->
+  <section class="section section--alt" id="education">
+    <div class="container">
+      <div class="section__head section__head--center fade-up">
+        <h2 class="section__title">Education</h2>
+      </div>
+
+      <div class="edu__list">
+        <div class="edu-item fade-up" data-delay="0">
+          <div class="edu-item__icon"><i class="fa-solid fa-building-columns"></i></div>
+          <div class="edu-item__body">
+            <div class="edu-item__row">
+              <div>
+                <h3>Bachelor of Technology — Computer Science Engineering</h3>
+                <p class="edu-item__inst">Arya College of Engineering &amp; IT, Jaipur</p>
+              </div>
+              <div class="edu-item__right">
+                <span class="edu-item__score">CGPA: 8.23 / 10</span>
+                <span class="edu-item__year">2022 – 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="edu-item fade-up" data-delay="100">
+          <div class="edu-item__icon"><i class="fa-solid fa-school"></i></div>
+          <div class="edu-item__body">
+            <div class="edu-item__row">
+              <div>
+                <h3>Senior Secondary — Class XII (RBSE)</h3>
+                <p class="edu-item__inst">Bal Bharti Public Senior Secondary School</p>
+              </div>
+              <div class="edu-item__right">
+                <span class="edu-item__score">94.80%</span>
+                <span class="edu-item__year">2020 – 2021</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="edu-item fade-up" data-delay="200">
+          <div class="edu-item__icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="edu-item__body">
+            <div class="edu-item__row">
+              <div>
+                <h3>Secondary — Class X (RBSE)</h3>
+                <p class="edu-item__inst">Sanskar Senior Secondary School</p>
+              </div>
+              <div class="edu-item__right">
+                <span class="edu-item__score">76.50%</span>
+                <span class="edu-item__year">2018 – 2019</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="section__head section__head--center section__head--sub fade-up">
+        <h2 class="section__title">Certifications</h2>
+      </div>
+      <div class="cert__grid">
+        <div class="cert-card fade-up" data-delay="0">
+          <div class="cert-card__icon"><i class="fa-brands fa-redhat"></i></div>
+          <div>
+            <h4>Red Hat Certified System Administrator</h4>
+            <span>Red Hat · RHCSA</span>
+          </div>
+        </div>
+        <div class="cert-card fade-up" data-delay="80">
+          <div class="cert-card__icon"><i class="fa-brands fa-cisco"></i></div>
+          <div>
+            <h4>Programming Essentials in C</h4>
+            <span>Cisco Networking Academy</span>
+          </div>
+        </div>
+        <div class="cert-card fade-up" data-delay="160">
+          <div class="cert-card__icon"><i class="fa-solid fa-leaf"></i></div>
+          <div>
+            <h4>Introduction to MongoDB</h4>
+            <span>MongoDB University</span>
+          </div>
+        </div>
+        <div class="cert-card fade-up" data-delay="240">
+          <div class="cert-card__icon"><i class="fa-solid fa-robot"></i></div>
+          <div>
+            <h4>Artificial Intelligence &amp; Machine Learning</h4>
+            <span>WE RNS IT Solutions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────────── -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__head section__head--center fade-up">
+        <h2 class="section__title">Let's Connect</h2>
+      </div>
+
+      <!-- Form centered, full width max -->
+      <div class="contact__center fade-up">
+        <form class="contact__form" id="contactForm" data-delay="100" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-field">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="What's this about?" />
+          </div>
+          <div class="form-field">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" rows="7" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="formSubmitBtn">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form__note">
+            <i class="fa-solid fa-circle-info"></i>
+            Clicking "Send Message" will open your email app with the message pre-filled.
+          </p>
+        </form>
+      </div>
+
+      <!-- Info row below form -->
+      <div class="contact__below fade-up" data-delay="150">
+        <div class="contact__items-row">
+          <a href="mailto:thakanrajani@gmail.com" class="contact__item">
+            <div class="contact__item-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="contact__item-label">Email</span>
+              <span class="contact__item-value">thakanrajani@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:+918949336487" class="contact__item">
+            <div class="contact__item-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="contact__item-label">Phone</span>
+              <span class="contact__item-value">+91 89493 36487</span>
+            </div>
+          </a>
+          <div class="contact__item">
+            <div class="contact__item-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <span class="contact__item-label">Location</span>
+              <span class="contact__item-value">Bengaluru, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__socials contact__socials--center">
+          <a href="https://www.linkedin.com/in/rajani-thakan-550317272/" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/rajani4001" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://leetcode.com/u/rajnik1/" target="_blank" rel="noopener" title="LeetCode"><i class="fa-solid fa-code"></i></a>
+          <a href="https://www.codechef.com/users/rajnik1" target="_blank" rel="noopener" title="CodeChef"><i class="fa-solid fa-laptop-code"></i></a>
+          <a href="https://www.geeksforgeeks.org/profile/thakanraafv?tab=activity" target="_blank" rel="noopener" title="GeeksforGeeks"><i class="fa-solid fa-g"></i></a>
+          <a href="https://www.hackerrank.com/profile/thakanrajani" target="_blank" rel="noopener" title="HackerRank"><i class="fa-brands fa-hackerrank"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>Rajani Thakan</p>
+      <p class="footer__copy">thakanrajani@gmail.com &nbsp;·&nbsp; Bengaluru, India &nbsp;·&nbsp; © 2026</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top -->
+  <button class="btt" id="btt" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
